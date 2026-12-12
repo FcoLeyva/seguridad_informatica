@@ -1,18 +1,46 @@
+
 import dns
 import ip_url
 import subdominios
-opc = ""
-while opc != "6": 
+import banner_grabbing
 
+opc = ""
+
+while opc != "6":
+
+    print("\n==============================================")
     print("Sistema para prueba de seguridad e informatica")
     print("Desarrollado por Francisco")
-    print("1.Obtener la ip de una url \n2.subdominios \n3.dns \n4.opcion \n5.opcion \n6.salir")
-    opc = input("seleccione una opcion: ")
-    if opc == "1": ip_url.main()
-    elif opc == "2": subdominios.main()
-    elif opc == "3": dns.main()
-    elif opc == "4": print("opcion 4")
-    elif opc == "5": print("opcion 5")
-    elif opc == "6": print("saliendo del sistema")
-    else: print("opcion no valida")
-print("Gracias por usar el sistema")
+    print("==============================================")
+
+    print("1. Obtener la IP de una URL")
+    print("2. Buscar subdominios")
+    print("3. DNS")
+    print("4. Banner Grabbing")
+    print("5. Opcion")
+    print("6. Salir")
+
+    opc = input("\nSeleccione una opcion: ")
+
+    if opc == "1":
+        ip_url.main()
+
+    elif opc == "2":
+        subdominios.main()
+
+    elif opc == "3":
+        dns.main()
+
+    elif opc == "4":
+        banner_grabbing.main()
+
+    elif opc == "5":
+        print("Opcion 5")
+
+    elif opc == "6":
+        print("Saliendo del sistema")
+
+    else:
+        print("Opcion no valida")
+
+print("\nGracias por usar el sistema")
